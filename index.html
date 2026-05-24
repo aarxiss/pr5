@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Практична робота 5: Асинхронне програмування та API</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="container">
+    <h1>Практична робота №5: Асинхронне програмування</h1>
+    
+    <div class="controls">
+        <button id="loadUsersBtn">Завантажити користувачів (Console)</button>
+        <button id="loadPokemonBtn">Знайти Покемона</button>
+    </div>
+
+    <div id="loader" class="loader hidden">Шукаємо дані...</div>
+    <div id="errorBox" class="error-box hidden"></div>
+
+    <div id="pokemonCard" class="card hidden">
+        <img id="pokeImage" src="" alt="Pokemon">
+        <div class="card-info">
+            <h2 id="pokeName"></h2>
+            <p><strong>ID:</strong> <span id="pokeId"></span></p>
+            <p><strong>Тип:</strong> <span id="pokeType"></span></p>
+            <p><strong>Вага:</strong> <span id="pokeWeight"></span></p>
+        </div>
+    </div>
+
+    <h3>Сирі дані JSON:</h3>
+    <pre id="pokemonOutput"></pre>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
